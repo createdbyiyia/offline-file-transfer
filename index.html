@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ff5b45" />
-    <title>Send Files From PC to Phone — No Internet, No Bluetooth | Optical Transfer</title>
+    <title>Send Files From PC to Phone Without Internet: QR Code File Transfer | Optical Transfer</title>
     <meta
       name="description"
       content="Transfer files between your PC and phone with no internet, no Wi-Fi, no Bluetooth, no cable and no app. Your screen shows animated QR codes, your phone's camera reads them — the file travels as light. Free, private and fully offline."
@@ -56,6 +56,14 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "What is QR code file transfer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "QR code file transfer sends a file as a fast stream of QR codes. The sending screen splits the file into small pieces and shows them as animated QR codes; the receiving camera reads them and puts the file back together, checking it with a checksum. Because each code carries recovery data, missed frames do not matter. No network, Bluetooth or cable is involved."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "How do I transfer files from PC to phone without internet?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -103,6 +111,21 @@
             }
           }
         ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Optical Transfer",
+        "url": "https://createdbyiyia.github.io/offline-file-transfer/",
+        "description": "Send files between a computer and a phone with no internet, Wi-Fi or Bluetooth: the screen shows animated QR codes and the camera reads them.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (runs in a web browser)",
+        "browserRequirements": "Requires JavaScript and a camera on the receiving device",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "license": "https://opensource.org/licenses/MIT"
       }
     </script>
   </head>
@@ -203,6 +226,16 @@
 
       <section class="faq">
         <h2>Frequently asked questions</h2>
+        <details>
+          <summary>What is QR code file transfer?</summary>
+          <p>
+            QR code file transfer sends a file as a fast stream of QR codes. The sending screen
+            splits the file into small pieces and shows them as animated QR codes; the receiving
+            camera reads them and puts the file back together, checking it with a checksum.
+            Because each code carries recovery data, missed frames do not matter. No network,
+            Bluetooth or cable is involved.
+          </p>
+        </details>
         <details>
           <summary>How do I transfer files from PC to phone without internet?</summary>
           <p>
